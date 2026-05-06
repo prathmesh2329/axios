@@ -1,0 +1,65 @@
+body{
+    background-color: black;
+    color: aliceblue;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    min-height: 100vh;
+}
+.container{
+    width: 90%;
+    max-width: 1200px;
+    text-align: center;
+    padding-top: 40px;
+}
+h1{
+    font-size: 3rem;
+    letter-spacing: -1px;
+    margin-bottom: 20px;
+    color: rgb(233, 28, 28);
+}
+#searchmovies{
+    margin-bottom: 50px;
+}
+input{
+    padding:12px;
+    font-size: 1rem;
+    border: none;
+    border-radius: 25px 0 0 25px;
+    width: 300px;
+    outline: none;
+}
+button{
+    padding: 12px 25px;
+    font-size: 1rem;
+    background-color: rgb(157, 18, 18);
+    color: aliceblue;
+    border: none;
+    border-radius:0 25px 25px 0;
+    cursor: pointer;
+    transition: 0.2s;
+
+}
+button:hover{
+ background-color: rgb(213, 92, 92);   
+}
+#result-container{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+img{
+    width: 210px ;
+    height: 290px;
+  object-fit: cover;
+    border-radius: 8px;
+    box-shadow: 0 14px 15px black;
+    transition: transform 0.3s ease , filter 0.3s ease;
+}    
+img:hover{
+    transform: scale(1.08);
+    filter:brightness(1.1);
+    cursor: pointer;
+}
